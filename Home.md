@@ -31,5 +31,10 @@ This program converts a binary number to decimal or vice-versa.
 This program prints out Pascal's Triangle to a user-chosen number of rows between 1 and 13 inclusively.
 
 ### Lab 6:
+This is the first lab of the Othello game lab series. This program initializes a game board based off of user-chosen size (4x4-26x26). It then allows the user to set up a "scenario" by allowing them to drop tiles anywhere on the board. After "!!!" is imputed, the program will print the available moves for each colour and the user can make one legal move.
+
+### Lab 7:
+**Part 1:**
+
 
 
