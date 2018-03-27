@@ -39,7 +39,9 @@ This program is built onto lab 6 by being a functional Othello game. The "scenar
 
 **Part 2:**
 In this program, I now use my own "AI" opponent. There are 3 main decisions the opponent makes. The first is an override which will make any move that results in its opponent not having any moves available. If no such move exists, it will make the move with the highest score. The move score is the sum of:
+
 A) the number opponent tiles which would be flipped.
+
 B) the position of the tile being placed. To get the score for this part, the program compares the position to that of another array storing the scores for each spot on the board. The scores for the spots follow a similar model to the scores found in the board here: http://othellomaster.com/OM/Report/HTML/report.html
 
 
