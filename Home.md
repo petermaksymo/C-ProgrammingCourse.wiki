@@ -21,3 +21,15 @@ This is a change calculator. The user inputs an amount in cents less than 100 an
 This is a basic calculator where the user inputs 2 numbers and an elementary operation with the program printing the result.
 
 ### Lab 4:
+**Part 1:**
+This program prints a triangle of "^" with a user-chosen number of rows between 1 and 20 inclusively.
+
+**Part 2:**
+This program converts a binary number to decimal or vice-versa.
+
+### Lab 5:
+This program prints out Pascal's Triangle to a user-chosen number of rows between 1 and 13 inclusively.
+
+### Lab 6:
+
+
