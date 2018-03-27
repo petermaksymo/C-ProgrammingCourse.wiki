@@ -15,16 +15,20 @@ This is a resistor calculator. The user inputs the 4 colour bands of their resis
 
 ### Lab 3:
 **Part 1:**
+
 This is a change calculator. The user inputs an amount in cents less than 100 and the program returns the change using the least amount of coins.
 
 **Part 2:**
+
 This is a basic calculator where the user inputs 2 numbers and an elementary operation with the program printing the result.
 
 ### Lab 4:
 **Part 1:**
+
 This program prints a triangle of "^" with a user-chosen number of rows between 1 and 20 inclusively.
 
 **Part 2:**
+
 This program converts a binary number to decimal or vice-versa.
 
 ### Lab 5:
@@ -35,9 +39,11 @@ This is the first lab of the Othello game lab series. This program initializes a
 
 ### Lab 7:
 **Part 1:**
+
 This program is built onto lab 6 by being a functional Othello game. The "scenario" setup is removed and the user plays an "AI" opponent. I implemented the algorithm our instructor's told us to. This program bases its move on whichever would flip the most amount of tiles.
 
 **Part 2:**
+
 In this program, I now use my own "AI" opponent. There are 3 main decisions the opponent makes. The first is an override which will make any move that results in its opponent not having any moves available. If no such move exists, it will make the move with the highest score. The move score is the sum of:
 
 A) the number opponent tiles which would be flipped.
