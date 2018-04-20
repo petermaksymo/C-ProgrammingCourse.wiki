@@ -50,4 +50,10 @@ A) the number opponent tiles which would be flipped.
 
 B) the position of the tile being placed. To get the score for this part, the program compares the position to that of another array storing the scores for each spot on the board. The scores for the spots follow a similar model to the scores found in the board here: http://othellomaster.com/OM/Report/HTML/report.html
 
+## Lab 8:
 
+This program is meant to maintain a personal music library using linked lists. We were given skeleton code but had to create most of the "magic". This involved creating a node structure to store artist, song and genre. We then created functions to insert, delete, search by song name, print, and quit. Insertion and deletion involved using `malloc` to dynamically allocate memory and then freeing it when deleting.
+
+## Lab 9:
+
+This program is a continuation of the personal music library program from lab 8. This time, we needed to implement a Cocktail sorting algorithm which sorts the library alphabetically by artist and then, in the case of a tie, by song name.
